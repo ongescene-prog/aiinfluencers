@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Beat Battle voor producers in Nederland | WaitaBEAT</title>
+<meta name="description" content="Beat Battle #1 voor producers in Nederland. Gratis meedoen met twee eigen beats in trap, drill, R&B of afrobeats. Win studio-uren met een engineer van ONGESCENE en een Bax Music-cadeaubon van €1.000.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WaitaBEAT">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:url" content="https://waitabeat.com/beat-battle.html">
+<meta property="og:title" content="Beat Battle voor producers in Nederland | WaitaBEAT">
+<meta property="og:description" content="Gratis meedoen met twee eigen beats. Win studio-uren en een Bax Music-cadeaubon van €1.000.">
+<meta property="og:image" content="https://waitabeat.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://waitabeat.com/beat-battle.html">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/battle/mengtafel.webp" as="image">
+<style>
+@font-face{font-family:"Baloo 2";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/baloo2-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Baloo 2";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/baloo2-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{color-scheme:dark;--bg:#0A0A0A;--panel:#131410;--line:#2B2E22;--line2:#4a4f36;--ink:#F4F6EC;--mute:#A3A892;--lime:#D4FF00;--lime-ink:#0A0A0A;
+  --gut:max(20px,env(safe-area-inset-left,0px));--gutr:max(20px,env(safe-area-inset-right,0px));--ease:cubic-bezier(.16,1,.3,1)}
+@media(min-width:800px){:root{--gut:max(48px,env(safe-area-inset-left,0px));--gutr:max(48px,env(safe-area-inset-right,0px))}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-color:var(--line2) var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo 2",system-ui,sans-serif;font-size:1.125rem;line-height:1.5;font-weight:500;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+::selection{background:var(--lime);color:var(--lime-ink)}
+.wrap{max-width:1180px;margin-inline:auto;padding-left:var(--gut);padding-right:var(--gutr)}
+.skip{position:fixed;left:12px;top:-80px;z-index:100;background:var(--lime);color:var(--lime-ink);font-weight:800;padding:10px 18px;border-radius:12px;text-decoration:none}
+.skip:focus{top:12px}
+
+/* top */
+.top{position:absolute;inset:0 0 auto;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:inline-flex;align-items:center;font-weight:800;font-size:1.7rem;letter-spacing:-.03em;line-height:1;text-decoration:none}
+.logo .wab{width:.86em;height:.86em;margin:0 .03em}
+.mini{font-weight:800;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;background:var(--lime);color:var(--lime-ink);font-size:1rem}
+
+/* hero */
+.hero{position:relative;isolation:isolate;padding:118px 0 44px;overflow:hidden}
+.hero .ph{position:absolute;inset:0;z-index:-1}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:30% 60%;filter:saturate(.3) contrast(1.15) brightness(.62)}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,.15) 45%,var(--bg) 100%)}
+.hero h1{font-weight:800;font-size:clamp(3rem,10.5vw,6rem);line-height:.9;letter-spacing:-.035em;margin:0;max-width:11ch;text-wrap:balance}
+.hero h1 span{display:block;font-size:.62em;letter-spacing:-.025em;margin-top:.12em}
+.dot{color:var(--lime)}
+.lead{font-size:clamp(1.2rem,2.4vw,1.45rem);line-height:1.35;max-width:34ch;margin:22px 0 0;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.chips li{font-weight:700;font-size:.95rem;padding:6px 14px 4px;border:1.5px solid rgba(244,246,236,.55);border-radius:999px;background:rgba(10,10,10,.45)}
+.wab-hero{height:auto;position:absolute;right:max(8px,calc(50% - 600px));top:84px;width:clamp(96px,22vw,300px);transform:rotate(8deg);z-index:1;pointer-events:none}
+.cta{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 32px;border-radius:999px;background:var(--lime);color:var(--lime-ink);font-weight:800;font-size:1.25rem;text-decoration:none;transition:transform .25s var(--ease),background-color .2s}
+.btn:hover{background:#e2ff4d;transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn:focus-visible{outline-color:var(--ink)}
+.btn svg{width:22px;height:22px}
+.when{font-weight:700;color:var(--mute);font-size:1.05rem}
+.when b{color:var(--ink);font-weight:800}
+
+/* genres */
+.genres{margin-top:8px}
+.g{display:flex;align-items:center;min-height:clamp(84px,14vw,132px);padding-block:6px}.gi{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%}
+.g h2{margin:0;font-weight:800;font-size:clamp(3rem,12vw,7.2rem);line-height:1;letter-spacing:-.035em}
+.g p{margin:0;text-align:right;font-weight:700;font-size:clamp(.95rem,2vw,1.2rem);line-height:1.2}
+.g p b{display:block;font-weight:800;font-size:1.12em}.g p b.sell{font-size:.92em;font-weight:700;opacity:.85}
+.trap{background:var(--bg);border-block:1px solid var(--line)}.trap h2{color:var(--lime)}
+.drill{background:#1B2466}.rnb{background:#3A1F4D}.afro{background:#FF9F1C;color:var(--lime-ink)}
+
+/* prizes */
+.sect{padding-block:clamp(48px,8vw,88px) 0}
+.sect h2.t{font-weight:800;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1;letter-spacing:-.03em;margin:0 0 24px}
+.prize{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:820px){.prize{grid-template-columns:1.6fr 1fr}.pz.wide{grid-column:1/-1;min-height:0}}
+.pz{border-radius:26px;padding:26px 28px;display:flex;align-items:center;gap:22px;min-height:180px}
+.pz .k{font-weight:700;font-size:1rem;margin:0 0 4px}
+.pz .v{font-weight:800;font-size:clamp(1.45rem,3vw,1.9rem);line-height:1.15;margin:0;text-wrap:balance}
+.pz.main{background:var(--lime);color:var(--lime-ink)}
+.pz.main .k{opacity:.7}
+.pz.side{background:var(--panel);border:1.5px solid var(--line)}
+.pz.side .k{color:var(--mute)}
+.pz>div{flex:1;min-width:0}
+.gc{flex:none;width:clamp(150px,30vw,236px);aspect-ratio:236/148;border-radius:14px;overflow:hidden;display:flex;transform:rotate(-4deg);box-shadow:0 12px 26px rgba(0,0,0,.35);border:3px solid var(--bg)}
+.gc .l{flex:1;background:var(--ink);color:var(--bg);padding:8% 7%;display:flex;flex-direction:column;justify-content:space-between}
+.gc .l span{font-weight:800;font-size:clamp(.8rem,1.7vw,1.3rem);line-height:1;background:#B0122B;color:#fff;padding:6px 7px 3px;border-radius:6px;align-self:flex-start}
+.gc .l i{font-style:normal;font-weight:700;font-size:clamp(.5rem,1vw,.72rem);letter-spacing:.12em;text-transform:uppercase}
+.gc .r{flex:1.1;background:#8E0F22;color:#fff;font-weight:800;font-size:clamp(1.3rem,3.2vw,2.35rem);display:flex;align-items:flex-end;justify-content:flex-end;padding:0 7% 6% 0;letter-spacing:-.02em}
+@media(max-width:600px){.wab-hero{top:66px;right:10px;width:84px}.hero{padding-top:164px}.gi{flex-direction:column;align-items:flex-start;gap:4px}.g{padding-block:18px}.g p{text-align:left}.g p b{display:inline;margin-left:.35em}.g p b.sell{display:block;margin:2px 0 0}}
+@media(max-width:519px){.pz.main{flex-direction:column;align-items:flex-start}.gc{width:200px;margin:4px 0 6px 6px}}
+.note{color:var(--mute);font-size:1rem;margin:14px 0 0}
+
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:1fr;gap:4px 20px;padding:20px 0;border-bottom:1px solid var(--line)}
+@media(min-width:820px){.steps li{grid-template-columns:220px 1fr}}
+.steps time{font-weight:800;color:var(--lime);font-size:1.15rem;line-height:1.3}
+.steps p{margin:0;font-size:1.15rem;max-width:56ch}
+.steps p b{font-weight:800}
+
+/* final cta */
+.end{margin-top:clamp(48px,8vw,88px);background:var(--panel);border-block:1px solid var(--line);padding-block:clamp(40px,7vw,72px)}
+.end h2{font-weight:800;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1;letter-spacing:-.03em;margin:0;max-width:16ch}
+.end p{margin:12px 0 0;color:var(--mute);max-width:52ch}
+
+/* details */
+.more{padding-block:clamp(36px,6vw,64px)}
+.more details{border-top:1px solid var(--line)}
+.more details:last-child{border-bottom:1px solid var(--line)}
+.more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;font-weight:800;font-size:1.2rem}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"";width:12px;height:12px;border-right:3px solid var(--lime);border-bottom:3px solid var(--lime);transform:rotate(45deg) translateY(-3px);transition:transform .3s var(--ease);flex:none}
+.more details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.more .body{padding:0 0 22px;max-width:68ch;color:#d7dacb}
+.more .body p{margin:0 0 12px}
+.more a{text-underline-offset:3px}
+.more a:hover{color:var(--lime)}
+
+/* partners + footer */
+.partners{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:26px 44px;padding-block:34px;border-top:1px solid var(--line)}
+.partners img{height:var(--h);width:auto;opacity:.5}
+footer{border-top:1px solid var(--line);padding-block:26px 40px;color:var(--mute);font-size:.95rem}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:10px;font-weight:700;color:var(--ink)}
+footer nav a{text-decoration:none;padding:8px 0}
+footer nav a:hover{color:var(--lime)}
+footer p{margin:0;max-width:90ch}
+
+/* sticky mobile cta */
+.stick{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px var(--gutr) calc(10px + env(safe-area-inset-bottom,0px)) var(--gut);background:rgba(10,10,10,.92);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .45s var(--ease)}
+.stick.on{transform:none}
+.stick .when{font-size:.95rem;line-height:1.2}
+.stick .btn{min-height:50px;padding:0 22px;font-size:1.05rem;flex:none}
+@media(min-width:820px){.stick{display:none}}
+
+/* one moment: bands slide in */
+@media(prefers-reduced-motion:no-preference){
+ .js .g{transform:translateX(-6%);opacity:.001;transition:transform .9s var(--ease),opacity .6s var(--ease)}
+ .js .g.in{transform:none;opacity:1}
+ .js .g:nth-child(2){transition-delay:.06s}.js .g:nth-child(3){transition-delay:.12s}.js .g:nth-child(4){transition-delay:.18s}
+}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body class="page-beat-battle">
+<a class="skip" href="#inhoud">Ga direct naar de inhoud</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./" aria-label="WaitaBEAT, naar de homepage">wait<svg class="wab" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><circle fill="#D4FF00" cx="512" cy="512" r="512"/><rect fill="#0A0A0A" x="322" y="238" width="140" height="330" rx="36"/><rect fill="#0A0A0A" x="562" y="238" width="140" height="330" rx="36"/><rect fill="#0A0A0A" x="440" y="680" width="230" height="84" rx="42"/></svg>beat</a>
+  <a class="mini" href="./#aanmelden">Meld je aan</a>
+</div></header>
+
+<main id="inhoud">
+<section class="hero">
+  <div class="ph"><img src="img/battle/mengtafel.webp" alt="" width="1400" height="789" fetchpriority="high"></div>
+  <img class="wab-hero" src="img/battle/wab-blij.webp" alt="" width="520" height="507">
+  <div class="wrap">
+    <h1>beat battle <span>voor producers<b class="dot">.</b></span></h1>
+    <p class="lead">Stuur twee eigen beats in. Win studio-uren met een engineer en een cadeaubon van €1.000.</p>
+    <ul class="chips"><li>Battle #1</li><li>Gratis meedoen</li><li>16+</li><li>Woon je in Nederland</li></ul>
+    <div class="cta">
+      <a class="btn" href="./#aanmelden">Meld je aan<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="when" data-when><b>Aanmelden is open</b> t/m zo 3 jan 23.59</p>
+    </div>
+  </div>
+</section>
+
+<section class="genres" aria-label="De vier genres">
+  <div class="g trap"><div class="wrap gi"><h2>trap</h2><p>4 plekken<b>winnaar: 2 uur studio</b><b class="sell">+ gratis verkopen op WaitaBEAT</b></p></div></div>
+  <div class="g drill"><div class="wrap gi"><h2>drill</h2><p>4 plekken<b>winnaar: 2 uur studio</b><b class="sell">+ gratis verkopen op WaitaBEAT</b></p></div></div>
+  <div class="g rnb"><div class="wrap gi"><h2>r&amp;b</h2><p>4 plekken<b>winnaar: 2 uur studio</b><b class="sell">+ gratis verkopen op WaitaBEAT</b></p></div></div>
+  <div class="g afro"><div class="wrap gi"><h2>afrobeats</h2><p>4 plekken<b>winnaar: 2 uur studio</b><b class="sell">+ gratis verkopen op WaitaBEAT</b></p></div></div>
+</section>
+
+<section class="sect"><div class="wrap">
+  <h2 class="t">dit kun je winnen<span class="dot">.</span></h2>
+  <div class="prize">
+    <div class="pz main">
+      <div><p class="k">eindwinnaar</p><p class="v">4 studio-uren, releaseadvies en een cadeaubon van €1.000</p></div>
+      <div class="gc" aria-hidden="true"><div class="l"><span>Bax Music</span><i>cadeaubon</i></div><div class="r">€1.000</div></div>
+    </div>
+    <div class="pz side"><div><p class="k">beste idee van een founder</p><p class="v">een vaste plek op waitabeat.com</p></div></div>
+  <div class="pz side wide"><div><p class="k">winnaar van elk genre</p><p class="v">2 uur studio met een engineer van ONGESCENE, en je beats verkopen op WaitaBEAT zonder abonnement</p></div></div>
+  </div>
+  <p class="note">Wij promoten de winnaars. Je beat en je rechten blijven altijd van jou.</p>
+</div></section>
+
+<section class="sect"><div class="wrap">
+  <h2 class="t">zo werkt het<span class="dot">.</span></h2>
+  <ol class="steps">
+    <li><time>vanaf zo 6 dec 18.00</time><p><b>Kies je genre en stuur twee links</b> naar beats die je zelf hebt gemaakt, zonder AI. Kan tot zo 3 jan 23.59.</p></li>
+    <li><time>za 9 jan</time><p><b>De jury kiest er 16</b>, hooguit 4 per genre. Vier audio engineers van ONGESCENE luisteren naar alles. Iedereen krijgt een mail, ook zonder plek.</p></li>
+    <li><time>tot zo 21 feb</time><p><b>Elk genre krijgt een eigen week.</b> De jury telt voor 80 procent, het publiek voor 20. Dan volgt de finale.</p></li>
+  </ol>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <h2>jouw beat, hun oren<span class="dot">.</span></h2>
+  <p>Gratis. Geen kleine lettertjes over je rechten: je beat en je royalty's blijven van jou.</p>
+  <div class="cta"><a class="btn" href="./#aanmelden">Meld je aan<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="when" data-when><b>Aanmelden is open</b> t/m zo 3 jan 23.59</p></div>
+</div></section>
+
+<section class="more"><div class="wrap">
+  <details><summary>Voor wie is de beat battle?</summary><div class="body"><p>Voor iedereen van 16 jaar of ouder die in Nederland woont en zelf beats maakt. Je hoeft niet bekend te zijn. Snel zijn hoeft ook niet: de jury kiest op kwaliteit, niet op wie het eerst is.</p></div></details>
+  <details><summary>Wat is een founding producer?</summary><div class="body"><p>Elke producer met een geldige aanmelding wordt founding producer, ook buiten de 16. Founders krijgen gratis promotie van WaitaBEAT zolang WaitaBEAT bestaat en denken mee over wat we bouwen. Het beste idee van een founder krijgt een vaste plek op waitabeat.com.</p></div></details>
+  <details><summary>Kan ik mijn beats verkopen?</summary><div class="body"><p>Ja. Win je je genre, dan verkoop je je beats op WaitaBEAT zonder abonnement en promoten wij je. Andere producers kunnen ook verkopen, met een abonnement. Je rechten blijven altijd van jou.</p></div></details>
+  <details><summary>Van wie zijn de beats?</summary><div class="body"><p>Je beat blijft van jou. Je behoudt de eigen rechten op de ingestuurde beat en 100% van het eigen royaltyaandeel.</p></div></details>
+  <details><summary>Alle regels</summary><div class="body"><p>Alles staat precies in de <a href="spelregels.html">spelregels</a>.</p></div></details>
+</div></section>
+</main>
+
+<div class="partners" aria-label="Met">
+  <img src="img/battle/logo-ongescene.png" alt="ONGESCENE" style="--h:26px">
+  <img src="img/battle/logo-vame.png" alt="VAME Studios" style="--h:32px">
+  <img src="img/battle/logo-cva.png" alt="Conservatorium van Amsterdam" style="--h:26px">
+  <img src="img/battle/logo-artez.png" alt="ArtEZ University of the Arts" style="--h:16px">
+</div>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer"><a href="./">Homepage</a><a href="voorwaarden.html">Voorwaarden</a><a href="privacy.html">Privacy</a><a href="spelregels.html">Spelregels</a><a href="mailto:info@waitabeat.com">Contact</a></nav>
+  <p>WaitaBEAT is een handelsnaam van ONGESCENE. KvK 96745665. Btw-id NL219044399B02. Hamerstraat 67N, 2512 CX Den Haag. info@waitabeat.com</p>
+</div></footer>
+
+<div class="stick" aria-hidden="true"><p class="when" data-when><b>Aanmelden is open</b> t/m zo 3 jan</p><a class="btn" href="./#aanmelden" tabindex="-1">Meld je aan</a></div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://waitabeat.com/beat-battle.html#page","url":"https://waitabeat.com/beat-battle.html","name":"Beat Battle voor producers in Nederland | WaitaBEAT","inLanguage":"nl","isPartOf":{"@id":"https://waitabeat.com/#site"},"about":{"@id":"https://waitabeat.com/#battle1"},"publisher":{"@id":"https://waitabeat.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WaitaBEAT","item":"https://waitabeat.com/"},{"@type":"ListItem","position":2,"name":"Beat Battle","item":"https://waitabeat.com/beat-battle.html"}]}]}</script>
+<script src="js/battle.js" defer></script>
+</body>
+</html>
